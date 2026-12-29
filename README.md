@@ -29,11 +29,10 @@
 </p>
 
 ### 🚀 Proyectos
-| Proyecto | Qué hace | Tecnologías |
-|---|---|---|
-| [TRiedSTRATS](https://github.com/diegosowtf/TRiedSTRATS) | Terminal de estrategias de day trading: señales, stop loss, take profit y backtest | Python, Kivy |
-| [sales-manager](https://github.com/diegosowtf/sales-manager) | DESCRIBE_AQUÍ_EN_UNA_LÍNEA | TECNOLOGÍAS |
-| [daily-leetcode](https://github.com/diegosowtf/daily-leetcode) | Práctica diaria de problemas de LeetCode | Python |
+- [TRiedSTRATS](https://github.com/diegosowtf/TRiedSTRATS)
+- [INV-CONTROL](https://github.com/diegosowtf/INV-CONTROL)
+- [CORBD](https://github.com/diegosowtf/CORBD)
+- [daily-leetcode](https://github.com/diegosowtf/daily-leetcode)
 
 ### 📚 Aprendiendo
 Diseño de casos de prueba, reporte de defectos y pruebas con pytest.
