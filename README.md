@@ -9,10 +9,13 @@
 <p align="center">
   <a href="https://linkedin.com/in/diegosandoval-sv"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:diegosandoval.ismael@gmail.com"><img src="https://img.shields.io/badge/Correo-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
-  <img src="https://komarev.com/ghpvc/?username=diegosowtf&style=for-the-badge&color=3b4252&label=VISITAS" alt="Visitas">
 </p>
 
 ---
+
+<p align="center">
+  <img src="./algoritmos.svg" alt="Animación de un algoritmo de ordenamiento y mis tecnologías" width="100%">
+</p>
 
 ## 🧑‍💻 Sobre mí
 
@@ -55,15 +58,6 @@ class DiegoSandoval:
   <a href="https://github.com/diegosowtf/INV-CONTROL"><img src="https://img.shields.io/badge/INV--CONTROL-161b22?style=for-the-badge&logo=github&logoColor=white" alt="INV-CONTROL"></a>
   <a href="https://github.com/diegosowtf/CORBD"><img src="https://img.shields.io/badge/CORBD-161b22?style=for-the-badge&logo=github&logoColor=white" alt="CORBD"></a>
   <a href="https://github.com/diegosowtf/daily-leetcode"><img src="https://img.shields.io/badge/daily--leetcode-161b22?style=for-the-badge&logo=github&logoColor=white" alt="daily-leetcode"></a>
-</p>
-
-## 📊 Actividad
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=diegosowtf&theme=github-dark-blue&hide_border=true&locale=es" alt="Racha de contribuciones">
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diegosowtf&theme=github-compact&hide_border=true&custom_title=Contribuciones" alt="Gráfica de contribuciones" width="100%">
 </p>
 
 <p align="center">
