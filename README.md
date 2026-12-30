@@ -39,13 +39,13 @@ class DiegoSandoval:
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=py,cpp&theme=dark" alt="py,cpp" height="48"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/kivy/kivy/master/kivy/data/logo/kivy-icon-256.png" alt="Kivy" height="48"> <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="django" height="48"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/kivy/kivy/master/kivy/data/logo/kivy-icon-256.png" alt="Kivy" height="48"> <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="django" height="48"> <img src="https://skillicons.dev/icons?i=qt&theme=dark" alt="PyQt6" height="48"></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="postgres" height="48"></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="git,github" height="48"></td>
   </tr>
   <tr>
     <td align="center">Python · C++ · VBA</td>
-    <td align="center">Kivy · Tkinter · Django</td>
+    <td align="center">Kivy · PyQt6 · Tkinter · Django</td>
     <td align="center">PostgreSQL · pandas<br>Matplotlib · Excel</td>
     <td align="center">Git · pytest · Claude</td>
   </tr>
